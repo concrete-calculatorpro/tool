@@ -1,0 +1,24 @@
+# robots.txt for ConcretePro Calculator
+# Allow all search engines to crawl the site
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://yourusername.github.io/concrete/sitemap.xml
+
+# Crawl-delay for polite crawling (optional)
+Crawl-delay: 1
+
+# Allow indexing of all HTML pages
+Allow: /index.html
+Allow: /about.html
+Allow: /contact.html
+Allow: /terms.html
+Allow: /privacy.html
+
+# Allow CSS and JavaScript for proper rendering
+Allow: /styles.css
+Allow: /script.js
+
+

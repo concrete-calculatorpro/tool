@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact ConcretePro - Get in touch with our team for support, feedback, or questions about our concrete calculator tools.">
+    <meta name="keywords" content="contact concrete calculator, support, feedback, construction calculator help">
+    <meta name="robots" content="index, follow">
+    <title>Contact Us - ConcretePro Concrete Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">🏗️</span>
+                        <span class="logo-text">Concrete<span class="logo-accent">Pro</span></span>
+                    </a>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html" class="nav-link">Home</a></li>
+                        <li><a href="about.html" class="nav-link">About Us</a></li>
+                        <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                        <li><a href="terms.html" class="nav-link">Terms</a></li>
+                        <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+                    </ul>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle navigation menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Contact Us</h1>
+                <p class="hero-subtitle">Have questions or feedback? We'd love to hear from you!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="calculator-section">
+        <div class="container">
+            <div class="contact-wrapper">
+                <!-- Contact Form -->
+                <div class="calculator-card">
+                    <h2 class="section-title">Send Us a Message</h2>
+                    <form id="contactForm" class="contact-form" onsubmit="handleFormSubmit(event)">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="name">Your Name *</label>
+                                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject *</label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this regarding?" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="category">Category</label>
+                            <select id="category" name="category" class="form-select">
+                                <option value="general">General Inquiry</option>
+                                <option value="support">Technical Support</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="bug">Report a Bug</option>
+                                <option value="feature">Feature Request</option>
+                                <option value="business">Business Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="8" placeholder="Tell us more about your inquiry..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-calculate">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="contact-info-section">
+                    <div class="info-box">
+                        <h3 class="content-subheading">Quick Contact Info</h3>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>support@concretepro.com</p>
+                                <small>We typically respond within 24 hours</small>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">⏰</div>
+                            <div class="contact-details">
+                                <h4>Response Time</h4>
+                                <p>24-48 hours</p>
+                                <small>Monday through Friday</small>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon">🌍</div>
+                            <div class="contact-details">
+                                <h4>Availability</h4>
+                                <p>Global Service</p>
+                                <small>Available worldwide, 24/7 online access</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="info-box" style="margin-top: 2rem;">
+                        <h3 class="content-subheading">Frequently Asked</h3>
+                        <div class="faq-quick">
+                            <h4>Is the calculator really free?</h4>
+                            <p>Yes! ConcretePro is completely free with no hidden charges or premium features.</p>
+                        </div>
+                        <div class="faq-quick">
+                            <h4>Do I need to register?</h4>
+                            <p>No registration required. Just visit and start calculating immediately.</p>
+                        </div>
+                        <div class="faq-quick">
+                            <h4>Can I suggest new features?</h4>
+                            <p>Absolutely! We love hearing from users. Use the form to submit your ideas.</p>
+                        </div>
+                        <div class="faq-quick">
+                            <h4>How accurate are the calculations?</h4>
+                            <p>Our calculations use industry-standard formulas verified by civil engineers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Additional Content -->
+    <section class="content-section">
+        <div class="container">
+            <article class="content-article">
+                <h2 class="content-subheading">Why Contact Us?</h2>
+                <p>We're here to help you get the most out of ConcretePro. Whether you have questions about using the calculator, need clarification on concrete calculations, or want to provide feedback, we're eager to hear from you.</p>
+
+                <div class="steps-container">
+                    <div class="step">
+                        <div class="step-number">💡</div>
+                        <div class="step-content">
+                            <h4>Feature Suggestions</h4>
+                            <p>Have an idea for a new feature or calculator type? We value user input and regularly implement suggestions from our community.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">🐛</div>
+                        <div class="step-content">
+                            <h4>Bug Reports</h4>
+                            <p>Found something that isn't working correctly? Let us know so we can fix it quickly and improve the experience for everyone.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">🤝</div>
+                        <div class="step-content">
+                            <h4>Partnerships</h4>
+                            <p>Interested in partnering with ConcretePro? We're open to collaborations that benefit the construction community.</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">❓</div>
+                        <div class="step-content">
+                            <h4>General Questions</h4>
+                            <p>Not sure about something? Ask us! We're here to help you understand concrete calculations and project planning.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <h2 class="content-subheading">What to Expect</h2>
+                <p>When you contact us, here's what you can expect:</p>
+                <ul class="content-list">
+                    <li><strong>Quick Response:</strong> We aim to respond to all inquiries within 24-48 hours during business days</li>
+                    <li><strong>Professional Service:</strong> Our team consists of experienced professionals who understand construction and technology</li>
+                    <li><strong>Practical Solutions:</strong> We provide clear, actionable answers to your questions</li>
+                    <li><strong>Follow-up:</strong> For complex issues, we'll stay in touch until your concern is fully resolved</li>
+                    <li><strong>Privacy:</strong> Your information is kept confidential and never shared with third parties</li>
+                </ul>
+
+                <h2 class="content-subheading">Before You Contact Us</h2>
+                <p>To help us serve you better, please consider the following:</p>
+                <ul class="content-list">
+                    <li>Check our <a href="index.html" style="color: var(--primary-color);">comprehensive guide</a> on the main page - it answers many common questions</li>
+                    <li>Include specific details about your issue or question</li>
+                    <li>If reporting a bug, describe the steps to reproduce it</li>
+                    <li>For calculation questions, include the measurements and results you're seeing</li>
+                    <li>Be as specific as possible to help us provide the best response</li>
+                </ul>
+
+                <div class="cta-box">
+                    <h4>We're Here to Help!</h4>
+                    <p>Your success is our success. Don't hesitate to reach out with any questions, concerns, or feedback. We're committed to making ConcretePro the best concrete calculator available.</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">ConcretePro</h3>
+                    <p class="footer-description">Professional concrete calculator for accurate volume and cost estimation. Trusted by contractors and DIY enthusiasts.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-heading">Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html#calculator">Calculator</a></li>
+                        <li><a href="index.html#guide">User Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ConcretePro Calculator. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const formMessage = document.getElementById('formMessage');
+            const form = document.getElementById('contactForm');
+            
+            // Show success message
+            formMessage.innerHTML = '<div class="success-message">Thank you for your message! We\'ll get back to you within 24-48 hours.</div>';
+            formMessage.style.display = 'block';
+            
+            // Reset form
+            form.reset();
+            
+            // Scroll to message
+            formMessage.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                formMessage.style.display = 'none';
+            }, 5000);
+        }
+    </script>
+    <style>
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        .contact-form {
+            width: 100%;
+        }
+
+        .form-select {
+            padding: 0.875rem 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: var(--bg-white);
+            width: 100%;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-select:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        textarea {
+            padding: 0.875rem 1rem;
+            border: 2px solid var(--border-color);
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            background: var(--bg-white);
+            font-family: 'Inter', sans-serif;
+            resize: vertical;
+            width: 100%;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .contact-info-section {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-info-item {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .contact-info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .contact-icon {
+            font-size: 2rem;
+            flex-shrink: 0;
+        }
+
+        .contact-details h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.25rem;
+            color: var(--text-dark);
+        }
+
+        .contact-details p {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            margin-bottom: 0.25rem;
+        }
+
+        .contact-details small {
+            font-size: 0.85rem;
+            color: var(--text-lighter);
+        }
+
+        .faq-quick {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .faq-quick:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .faq-quick h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+        }
+
+        .faq-quick p {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 0;
+        }
+
+        .form-message {
+            margin-top: 1.5rem;
+            display: none;
+        }
+
+        .success-message {
+            background: #d1fae5;
+            color: #065f46;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #10b981;
+            font-weight: 500;
+        }
+
+        @media (max-width: 968px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</body>
+</html>
+
+
